@@ -1,0 +1,6 @@
+{
+  "name": "Clínica de Hemodiálisis Monte Sinaí",
+  "description": "Sitio web oficial de la Clínica de Hemodiálisis Monte Sinaí, especializada en el cuidado renal, prevención y tratamiento con un sistema integrado de lectura de contenidos a voz (TTS) con inteligencia artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
